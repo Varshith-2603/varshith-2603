@@ -36,7 +36,7 @@ What excites me most is **Physical AI**—machines that can **perceive, understa
   <img src="https://skillicons.dev/icons?i=python,java,git,github,bash" />
 </p>
 
-**Python**   • **Git** • **GitHub** • **Linux / Bash**
+**Python**   • **Git** • **GitHub** 
 
 ---
 
@@ -73,7 +73,7 @@ What excites me most is **Physical AI**—machines that can **perceive, understa
 
 **Architectures / Models**
 
-`ResNet` `VGG` `DenseNet` `EfficientNet` `YOLO` `Faster R-CNN` `SSD` `U-Net` `Vision Transformers` `SAM`
+`ResNet` `VGG` `DenseNet` `EfficientNet` `YOLO` `Faster R-CNN` `SSD` `U-Net` `Vision Transformers` 
 
 ---
 
@@ -119,7 +119,7 @@ What excites me most is **Physical AI**—machines that can **perceive, understa
   <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
 </p>
 
-**SQL** • **MySQL** • **PostgreSQL**
+**SQL** • **MySQL** 
 
 `Joins` `Subqueries` `CTEs` `Window Functions`  
 `Indexes` `Normalization` `Transactions` `ACID` `Query Optimization`
@@ -204,13 +204,6 @@ What excites me most is **Physical AI**—machines that can **perceive, understa
 
 `Bayes Theorem` `Distributions` `Expectation`  
 `Hypothesis Testing` `Confidence Intervals` `Correlation` `Covariance`
-
----
-
-### 🧠 Reinforcement Learning
-
-**MDP** • **Bellman Equation** • **Q-Learning** • **SARSA**  
-**DQN** • **PPO**
 
 ---
 
